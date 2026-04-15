@@ -1,0 +1,95 @@
+name: wifi_bridge
+description: WiFi file transfer and network monitor for Android
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # HTTP server (runs on phone to receive files)
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4
+  shelf_web_socket: ^1.0.4
+
+  # HTTP client (sends files to desktop)
+  dio: ^5.4.3
+
+  # WebSocket (real-time progress)
+  web_socket_channel: ^2.4.0
+
+  # Device discovery
+  multicast_dns: ^0.3.2+1
+
+  # File operations
+  file_picker: ^8.0.3
+  path_provider: ^2.1.3
+  open_file: ^3.3.2
+
+  # Network info
+  network_info_plus: ^5.0.3
+  connectivity_plus: ^6.0.3
+  network_tools: ^3.0.0
+
+  # Notifications
+  flutter_local_notifications: ^17.2.2
+  flutter_background_service: ^5.0.5
+  flutter_background_service_android: ^6.3.1
+
+  # Storage
+  drift: ^2.18.0
+  logger: ^2.0.2
+  path: ^1.9.0
+  shared_preferences: ^2.3.2
+  sqlite3_flutter_libs: ^0.5.22
+  flutter_secure_storage: ^9.2.2
+
+  # QR
+  mobile_scanner: ^5.2.3
+  qr_flutter: ^4.1.0
+
+  # Security
+  pointycastle: ^3.7.4
+  crypto: ^3.0.3
+
+  # UI
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.2.1
+  fl_chart: ^0.68.0
+  permission_handler: ^11.3.1
+
+  # Data classes
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.9.0
+
+  # Other utilities
+  uuid: ^4.5.1
+  intl: ^0.19.0
+  package_info_plus: ^8.0.2
+  device_info_plus: ^9.1.2
+
+  # Dynamic colors (Material You)
+  dynamic_color: ^1.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.10
+  freezed: ^2.5.2
+  riverpod_generator: ^2.4.0
+  json_serializable: ^6.8.0
+  drift_dev: ^2.18.0
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
